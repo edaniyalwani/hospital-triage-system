@@ -1,0 +1,352 @@
+{
+  "categorical_options": {
+    "site_id": [
+      "SITE-HEL-01",
+      "SITE-HEL-02",
+      "SITE-OUL-01",
+      "SITE-TMP-01",
+      "SITE-TUR-01"
+    ],
+    "arrival_mode": [
+      "ambulance",
+      "brought_by_family",
+      "helicopter",
+      "police",
+      "transfer",
+      "walk-in"
+    ],
+    "arrival_day": [
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "arrival_month": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "arrival_season": [
+      "autumn",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "shift": [
+      "afternoon",
+      "evening",
+      "morning",
+      "night"
+    ],
+    "age_group": [
+      "elderly",
+      "middle_aged",
+      "pediatric",
+      "young_adult"
+    ],
+    "sex": [
+      "F",
+      "M",
+      "Other"
+    ],
+    "language": [
+      "Arabic",
+      "English",
+      "Estonian",
+      "Finnish",
+      "Other",
+      "Russian",
+      "Somali",
+      "Swedish"
+    ],
+    "insurance_type": [
+      "military",
+      "none",
+      "private",
+      "public",
+      "unknown"
+    ],
+    "transport_origin": [
+      "home",
+      "nursing_home",
+      "other_hospital",
+      "outdoor",
+      "public_space",
+      "school",
+      "workplace"
+    ],
+    "pain_location": [
+      "abdomen",
+      "back",
+      "chest",
+      "extremity",
+      "head",
+      "multiple",
+      "none",
+      "pelvis",
+      "unknown"
+    ],
+    "mental_status_triage": [
+      "agitated",
+      "alert",
+      "confused",
+      "drowsy",
+      "unresponsive"
+    ],
+    "chief_complaint_system": [
+      "ENT",
+      "cardiovascular",
+      "dermatological",
+      "endocrine",
+      "gastrointestinal",
+      "genitourinary",
+      "infectious",
+      "musculoskeletal",
+      "neurological",
+      "ophthalmic",
+      "other",
+      "psychiatric",
+      "respiratory",
+      "trauma"
+    ]
+  },
+  "numeric_ranges": {
+    "systolic_bp": {
+      "min": 40.0,
+      "max": 226.9,
+      "median": 123.1
+    },
+    "diastolic_bp": {
+      "min": 20.0,
+      "max": 134.8,
+      "median": 75.3
+    },
+    "mean_arterial_pressure": {
+      "min": 30.7,
+      "max": 145.1,
+      "median": 91.9
+    },
+    "pulse_pressure": {
+      "min": -51.0,
+      "max": 163.7,
+      "median": 47.2
+    },
+    "heart_rate": {
+      "min": 30.0,
+      "max": 207.7,
+      "median": 89.6
+    },
+    "respiratory_rate": {
+      "min": 8.0,
+      "max": 51.5,
+      "median": 17.3
+    },
+    "temperature_c": {
+      "min": 35.1,
+      "max": 41.8,
+      "median": 37.5
+    },
+    "spo2": {
+      "min": 60.4,
+      "max": 100.0,
+      "median": 97.0
+    },
+    "gcs_total": {
+      "min": 3.0,
+      "max": 15.0,
+      "median": 15.0
+    },
+    "pain_score": {
+      "min": -1.0,
+      "max": 10.0,
+      "median": 5.0
+    },
+    "shock_index": {
+      "min": 0.19,
+      "max": 4.768,
+      "median": 0.724
+    },
+    "news2_score": {
+      "min": 0.0,
+      "max": 17.0,
+      "median": 2.0
+    },
+    "age": {
+      "min": 1.0,
+      "max": 94.0,
+      "median": 48.0
+    },
+    "weight_kg": {
+      "min": 2.0,
+      "max": 148.5,
+      "median": 76.0
+    },
+    "height_cm": {
+      "min": 45.0,
+      "max": 210.0,
+      "median": 171.1
+    },
+    "bmi": {
+      "min": 10.0,
+      "max": 65.0,
+      "median": 26.0
+    },
+    "num_prior_ed_visits_12m": {
+      "min": 0.0,
+      "max": 11.0,
+      "median": 1.0
+    },
+    "num_prior_admissions_12m": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 0.0
+    },
+    "num_active_medications": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 4.0
+    },
+    "num_comorbidities": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 5.0
+    },
+    "hx_hypertension": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_diabetes_type2": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_diabetes_type1": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_asthma": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_copd": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_heart_failure": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_atrial_fibrillation": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_ckd": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_liver_disease": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_malignancy": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_obesity": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_depression": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_anxiety": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_dementia": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_epilepsy": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_hypothyroidism": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_hyperthyroidism": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_hiv": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_coagulopathy": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_immunosuppressed": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_pregnant": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_substance_use_disorder": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_coronary_artery_disease": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_stroke_prior": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "hx_peripheral_vascular_disease": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  }
+}
